@@ -2153,9 +2153,9 @@
       <div class="sep-line"></div>
     </div>
     <h2 class="section-title fancy" id="dress-code-title">Dress Code</h2>
-    <p class="section-sub">Formal attire required</p>
+    <p class="section-sub">Semi-formal attire</p>
     <p class="rules-text fancy" id="dress-code-examples">
-      A suit and tie, an evening gown, or an elegant jumpsuit would all be lovely choices.
+      Suit jackets for men and nice evening wear for women are good options.
     </p>
     <p class="rules-text fancy"><strong id="dress-code-restrictions">Please, no jeans or white dresses.</strong></p>
   </section>
@@ -2186,9 +2186,26 @@
 </div>
 
 <!-- ═══════════════════════════════════
-     GIFTS
+     BEACH BBQ
 ═══════════════════════════════════ -->
 <div class="section-bg-ivory-dark">
+  <section class="section" id="sec-beach-bbq" aria-labelledby="beach-bbq-title">
+    <div class="section-sep" aria-hidden="true">
+      <div class="sep-line"></div>
+      <div class="sep-img"></div>
+      <div class="sep-line"></div>
+    </div>
+    <h2 class="section-title fancy" id="beach-bbq-title">Beach BBQ</h2>
+    <p class="section-sub">Sunday, February 28th, 2027</p>
+    <p class="rules-text fancy" id="beach-bbq-time">12:00pm - 5:00pm at Leadbetter Beach</p>
+    <a href="https://maps.app.goo.gl/jeQWo4ZxY29aTtjw8" class="btn-primary" id="beach-bbq-location">View on Google Maps</a>
+  </section>
+</div>
+
+<!-- ═══════════════════════════════════
+     GIFTS
+═══════════════════════════════════ -->
+<div class="section-bg-ivory">
   <div class="section" id="sec-gifts">
     <div class="section-sep">
       <div class="sep-line"></div>
@@ -2224,7 +2241,7 @@
       <div class="sep-line" style="background: linear-gradient(to right, transparent, rgba(250,246,240,0.3), transparent)"></div>
     </div>
     <h2 class="section-title fancy" id="rsvp-title">RSVP</h2>
-    <p class="rsvp-deadline fancy" style="color: #f0c060;">Kindly respond by December 1st, 2026</p>
+    <p class="rsvp-deadline fancy" style="color: #f0c060;">Kindly respond by January 1st, 2027</p>
 
     <form class="rsvp-form" id="rsvpForm" onsubmit="submitRSVP(event); return false;">
 
@@ -2334,6 +2351,7 @@
     <a role="menuitem" href="#sec-accomm"    data-jump="accomm">Accommodations</a>
     <a role="menuitem" href="#sec-dress-code" data-jump="dressCode">Dress Code</a>
     <a role="menuitem" href="#sec-rules"     data-jump="rules">Rules</a>
+    <a role="menuitem" href="#sec-beach-bbq" data-jump="beachBbq">Beach BBQ</a>
     <a role="menuitem" href="#sec-gifts"     data-jump="gifts">Gifts</a>
     <a role="menuitem" href="#sec-rsvp"      data-jump="rsvp">RSVP</a>
   </div>
@@ -2507,6 +2525,7 @@ const I18N_INDEX = {
       menu: 'Dinner Menu',
       dressCode: 'Dress Code',
       rules: 'Rules',
+      beachBbq: 'Beach BBQ',
       gifts: 'Gifts',
       rsvp: 'RSVP',
     },
@@ -2521,10 +2540,14 @@ const I18N_INDEX = {
     accommodationsText: 'We have curated a selection of nearby hotels to make your stay as comfortable and memorable as possible. From luxurious retreats to charming boutique options, there is something for every guest.',
     accommodationsCta: 'View Recommended Hotels',
     dressCodeTitle: 'Dress Code',
-    dressCodeSub: 'Formal attire required',
-    dressCodeExamples: 'A suit and tie, an evening gown, or an elegant jumpsuit would all be lovely choices.',
+    dressCodeSub: 'Semi-formal attire',
+    dressCodeExamples: 'Suit jackets for men and nice evening wear for women are good options.',
     dressCodeRestrictions: 'Please, no jeans or white dresses.',
     rulesTitle: 'Rules',
+    beachBbqTitle: 'Beach BBQ',
+    beachBbqDate: 'Sunday, February 28th, 2027',
+    beachBbqTime: '12:00pm - 5:00pm at Leadbetter Beach',
+    beachBbqMap: 'View on Google Maps',
     rulesSub: 'A few kind requests',
     rulesText: 'To help us keep the day peaceful, safe, and focused on the ceremony, we kindly ask all guests to abide by the following requests.',
     rulesItems: [
@@ -2586,7 +2609,7 @@ const I18N_INDEX = {
     giftsSub: 'Your presence is our greatest gift',
     giftsText: "Your love and company on our special day is truly the greatest gift of all. However, if you'd like to contribute to our honeymoon it would be deeply appreciated.\n\nWe are looking forward to celebrating the start of married life together with a trip to Japan, where we'll enjoy beautiful scenery, romantic outings, and creating lifelong memories.\n\nWe're incredibly excited to begin this next chapter together and grateful for everyone helping us get there.",
     rsvpTitle: 'RSVP',
-    rsvpDeadline: 'Kindly respond by December 1st, 2026',
+    rsvpDeadline: 'Kindly respond by January 1st, 2027',
     rsvpGuestLabel: 'Number of Guests',
     rsvpGuestNote: 'All guests must be listed on your invitation to be seated.',
     rsvpNamesLabel: 'Full Name(s)',
@@ -2638,6 +2661,7 @@ const I18N_INDEX = {
       menu: 'Menú',
       dressCode: 'Código de vestimenta',
       rules: 'Reglas',
+      beachBbq: 'Parrillada en la playa',
       gifts: 'Regalos',
       rsvp: 'Confirmación',
     },
@@ -2652,10 +2676,14 @@ const I18N_INDEX = {
     accommodationsText: 'Hemos seleccionado una lista de hoteles cercanos para que tu estancia sea lo más cómoda y memorable posible. Desde retiros de lujo hasta opciones boutique con encanto, hay algo para cada invitado.',
     accommodationsCta: 'Ver hoteles recomendados',
     dressCodeTitle: 'Código de vestimenta',
-    dressCodeSub: 'Se requiere vestimenta formal',
-    dressCodeExamples: 'Un traje con corbata, un vestido de noche o un enterizo elegante son buenas opciones.',
+    dressCodeSub: 'Vestimenta semiformal',
+    dressCodeExamples: 'Las chaquetas de traje para hombres y la ropa de noche elegante para mujeres son buenas opciones.',
     dressCodeRestrictions: 'Por favor, no usen jeans ni vestidos blancos.',
     rulesTitle: 'Reglas',
+    beachBbqTitle: 'Parrillada en la playa',
+    beachBbqDate: 'Domingo, 28 de febrero de 2027',
+    beachBbqTime: '12:00 p. m. - 5:00 p. m. en Leadbetter Beach',
+    beachBbqMap: 'Ver en Google Maps',
     rulesSub: 'Algunas peticiones amables',
     rulesText: 'Para ayudarnos a mantener el día tranquilo, seguro y enfocado en la ceremonia, les pedimos amablemente a todos los invitados que respeten las siguientes peticiones.',
     rulesItems: [
@@ -2717,7 +2745,7 @@ const I18N_INDEX = {
     giftsSub: 'Tu presencia es nuestro mejor regalo',
     giftsText: 'Tu amor y compañía en nuestro día especial es, de verdad, el regalo más grande. Sin embargo, si te gustaría contribuir a nuestra luna de miel, lo agradeceríamos profundamente.\n\nEsperamos con ilusión celebrar el comienzo de nuestra vida de casados con un viaje a Japón, donde disfrutaremos de hermosos paisajes, paseos románticos y crearemos recuerdos para toda la vida.\n\nEstamos muy emocionados de comenzar juntos este próximo capítulo, y agradecidos con todos los que nos ayudan a llegar ahí.',
     rsvpTitle: 'Confirmación',
-    rsvpDeadline: 'Por favor responde antes del 1 de diciembre de 2026',
+    rsvpDeadline: 'Por favor responde antes del 1 de enero de 2027',
     rsvpGuestLabel: 'Número de invitados',
     rsvpGuestNote: 'Todos los invitados deben estar incluidos en su invitación para poder sentarse.',
     rsvpNamesLabel: 'Nombre(s) completo(s)',
@@ -2808,6 +2836,10 @@ function applyIndexTranslations(lang) {
   setText('#dress-code-restrictions', copy.dressCodeRestrictions);
 
   setText('#sec-rules .section-title', copy.rulesTitle);
+  setText('#beach-bbq-title', copy.beachBbqTitle);
+  setText('#sec-beach-bbq .section-sub', copy.beachBbqDate);
+  setText('#beach-bbq-time', copy.beachBbqTime);
+  setText('#beach-bbq-location', copy.beachBbqMap);
   setText('#sec-rules .section-sub', copy.rulesSub);
   setText('#sec-rules .rules-text', copy.rulesText);
   const rulesItems = document.querySelectorAll('#sec-rules .rules-item');
